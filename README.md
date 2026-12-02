@@ -164,6 +164,17 @@ Projeto acadêmico de engenharia de dados desenvolvido em Python para coleta e e
   <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-F57C00?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
+### LojaTudo
+
+<img src="https://img.shields.io/badge/PostgreSQL-Data%20Warehouse-0D47A1?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-OLTP%20%7C%20OLAP%20%7C%20ETL-F57C00?style=for-the-badge">
+
+Data Warehouse da LojaTudo em PostgreSQL: modelagem OLTP/OLAP, ETL dos CSVs e análises de vendas em SQL.
+
+<a href="https://github.com/sepolsedev/LojaTudo">
+  <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-0D47A1?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
 
 ## Estatísticas do GitHub
 
