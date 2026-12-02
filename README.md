@@ -48,6 +48,7 @@ Entre os projetos em desenvolvimento estão:
 ### 🟧 Documentos Fiscais
 
 <img src="https://img.shields.io/badge/Nota%20Fácil-MEI-F57C00?style=for-the-badge"> <img src="https://img.shields.io/badge/Emiti.me-NF--e-0D47A1?style=for-the-badge">
+
 ## Tecnologias
 
 <div align="center">
@@ -119,6 +120,17 @@ Aplicação web desenvolvida para estudo de componentes reativos, `props`, event
   <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-F57C00?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
+### Cadastro Vue
+
+<img src="https://img.shields.io/badge/Vue.js-CRUD%20de%20Usuários-0D47A1?style=for-the-badge&logo=vuedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Bootstrap-5-F57C00?style=for-the-badge&logo=bootstrap&logoColor=white">
+
+Sistema de cadastro de usuários com Vue 3, Vue Router e Bootstrap 5: cadastro com validação e máscara de telefone, lista com busca, edição e exclusão com confirmação, com dados salvos no LocalStorage.
+
+<a href="https://github.com/sepolsedev/cadastro-vue">
+  <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-0D47A1?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
 ### Dashboard de Cotações
 
 <img src="https://img.shields.io/badge/Python-Dashboard%20de%20Cotações-F57C00?style=for-the-badge&logo=python&logoColor=white">
@@ -127,16 +139,6 @@ Dashboard desenvolvido com Python para consulta e visualização de cotações d
 
 <a href="https://github.com/sepolsedev/dashboard-cotacoes-moedas">
   <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-0D47A1?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-### Sistema RFID de Produtos
-
-<img src="https://img.shields.io/badge/RFID-Python%20%2B%20PostgreSQL-0D47A1?style=for-the-badge">
-
-Sistema desenvolvido para cadastro e identificação de produtos utilizando códigos RFID, com interface em Python, banco de dados PostgreSQL e autenticação de usuários.
-
-<a href="https://github.com/sepolsedev/ws-rfid">
-  <img src="https://img.shields.io/badge/ABRIR-REPOSITÓRIO-F57C00?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 ### WS Dados
